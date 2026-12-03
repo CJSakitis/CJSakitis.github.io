@@ -1,5 +1,12 @@
+# Quarto working files
 /.quarto/
 **/*.quarto_ipynb
-.Rproj.user
 
+# RStudio local/session files
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+
+# macOS metadata
 .DS_Store
